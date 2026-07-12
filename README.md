@@ -1,6 +1,6 @@
 # 📦 StockMaster
 
-> **StockMaster** is a modern, production-ready, full-stack Inventory Management System designed to handle complex warehouse workflows, real-time stock levels, item movements, and user audits.
+> **StockMaster** is a modern, full-stack Inventory Management System designed to handle complex warehouse workflows, real-time stock levels, item movements, and user audits.
 >
 > Built with ❤️ as a collaborative team project by **Prince Jha** & **Sachin Jha**.
 
